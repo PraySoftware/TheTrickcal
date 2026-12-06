@@ -1,0 +1,90 @@
+{
+  "id": "7797ac8b-0b82-4e45-9db8-b4b79f368aa2",
+  "sentenceId": "7:0.178637:0.665443:0.650092:0.023664:1",
+  "task": 0,
+  "source": "\uB05D\uB2F6\uC774 \uD3BC\uCCD0\uC838 \uC788\uC5C8\uB2E4.",
+  "paddle": "?",
+  "surya": "\uB05D\uB2F6\uC774 \uD3BC\uCCD0\uC838 \uC788\uC5C8\uB2E4.",
+  "targetLanguage": "",
+  "instructions": "\u4F60\u8D1F\u8D23\u6821\u5BF9 OCR\u3002\u4EE5\u9009\u533A\u56FE\u50CF\u4E3A\u51C6\uFF0C\u6BD4\u8F83 PaddleOCR \u548C Surya\uFF0C\u4FDD\u6301\u539F\u8BED\u8A00\u548C\u6807\u70B9\u3002\u7ED9\u51FA\u6700\u53EF\u80FD\u7684\u6B63\u786E\u539F\u6587\u4E0E\u4E2D\u6587\u7406\u7531\uFF0C\u6307\u51FA\u770B\u4E0D\u6E05\u7684\u5B57\uFF0C\u4E0D\u8981\u51ED\u7A7A\u8865\u5199\u3002",
+  "imageLocations": [
+    {
+      "page": 7,
+      "regions": [
+        {
+          "a": {
+            "x": 0.45242480049109884,
+            "y": 0.6699306405548756
+          },
+          "b": {
+            "x": 0.4990791896869245,
+            "y": 0.6699306405548756
+          },
+          "c": {
+            "x": 0.4990791896869245,
+            "y": 0.6854345165238678
+          },
+          "d": {
+            "x": 0.45242480049109884,
+            "y": 0.6854345165238678
+          }
+        },
+        {
+          "a": {
+            "x": 0.5064456721915286,
+            "y": 0.6699306405548756
+          },
+          "b": {
+            "x": 0.5549416820135052,
+            "y": 0.6699306405548756
+          },
+          "c": {
+            "x": 0.5549416820135052,
+            "y": 0.6858425132598939
+          },
+          "d": {
+            "x": 0.5064456721915286,
+            "y": 0.6858425132598939
+          }
+        },
+        {
+          "a": {
+            "x": 0.5647636586863106,
+            "y": 0.6699306405548756
+          },
+          "b": {
+            "x": 0.6212400245549416,
+            "y": 0.6699306405548756
+          },
+          "c": {
+            "x": 0.6212400245549416,
+            "y": 0.6854345165238678
+          },
+          "d": {
+            "x": 0.5647636586863106,
+            "y": 0.6854345165238678
+          }
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "question": "\u8BF7\u5224\u65AD\u54EA\u79CD\u8BFB\u6CD5\u7B26\u5408\u56FE\u50CF\uFF0C\u5E76\u89E3\u91CA\u3002",
+      "reply": {
+        "answer": "\u56FE\u50CF\u4E2D\u7684\u97E9\u6587\u5E94\u4E3A\u300C\uB05D\uC5C6\uC774 \uD3BC\uCCD0\uC838 \uC788\uC5C8\uB2E4.\u300D\u3002PaddleOCR \u672A\u7ED9\u51FA\u6709\u6548\u5185\u5BB9\uFF08\u4EC5\u201C?\u201D\uFF09\uFF0CSurya \u7684\u300C\uB05D\uB2F6\uC774\u300D\u4E2D\u7B2C\u4E8C\u4E2A\u5B57\u8BC6\u522B\u6709\u8BEF\uFF0C\u628A\u300C\uC5C6\u300D\u8BEF\u8BFB\u6210\u4E86\u300C\uB2F6\u300D\u3002",
+        "options": [
+          {
+            "text": "\uB05D\uC5C6\uC774 \uD3BC\uCCD0\uC838 \uC788\uC5C8\uB2E4.",
+            "explanation": "\u7B2C\u4E00\u5F20\u56FE\u53EF\u89C1\u300C\uB05D\u300D\u300C\uC5C6\u300D\u300C\uC774\u300D\uFF1B\u300C\uC5C6\u300D\u4E3A\u300C\u3147\u002B\u3153\u002B\u3142\u002B\u3145\u300D\u7684\u53E0\u5199\uFF0CSurya \u8BEF\u8BC6\u4E3A\u300C\uB2F6\u300D\u3002\u7B2C\u4E8C\u5F20\u56FE\u4E3A\u300C\uD3BC\uCCD0\uC838\u300D\uFF0C\u7B2C\u4E09\u5F20\u56FE\u4E3A\u300C\uC788\uC5C8\uB2E4.\u300D\uFF0C\u4E0E Surya \u540E\u534A\u4E00\u81F4\u3002\u6309\u97E9\u6587\u5E38\u7528\u8868\u8FBE\u548C\u5B57\u5F62\uFF0C\u6B63\u786E\u539F\u6587\u4E3A\u300C\uB05D\uC5C6\uC774 \uD3BC\uCCD0\uC838 \uC788\uC5C8\uB2E4.\u300D\u3002"
+          }
+        ]
+      },
+      "attachments": null,
+      "access": null,
+      "agentScopePage": null
+    }
+  ],
+  "updatedAt": "2026-12-04T14:59:52.889377\u002B00:00",
+  "context": []
+}
