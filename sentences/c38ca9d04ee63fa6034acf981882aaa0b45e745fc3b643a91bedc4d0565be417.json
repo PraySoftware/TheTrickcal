@@ -1,0 +1,74 @@
+{
+  "id": "23:0.126458:0.264790:0.775322:0.020400:0",
+  "value": {
+    "page": 23,
+    "anchor": {
+      "a": {
+        "x": 0.12645794966236956,
+        "y": 0.2647898816809465
+      },
+      "b": {
+        "x": 0.901780233271946,
+        "y": 0.2647898816809465
+      },
+      "c": {
+        "x": 0.901780233271946,
+        "y": 0.28518971848225216
+      },
+      "d": {
+        "x": 0.12645794966236956,
+        "y": 0.28518971848225216
+      }
+    },
+    "originalText": "\uCC98\uC74C \uBCF4\uB294 \uBE5B\uC758 \uAE30\uB465\uC5D0 \uAE5C\uC9DD \uB180\uB790\uB2E4. \uB3D9\uC2DC\uC5D0 \uC5C4\uCCAD\uB09C \uD638\uAE30\uC2EC\uB3C4 \uC0DD\uACA8\uB0AC\uB2E4. \uBCC0\uD568\uC5C6\uB294 \uD558\uB8E8\uD558\uB8E8\uC5D0 \uC9C8\uB9B0 \uB098\uC5D0\uAC8C \uB0AF\uC120 \uBE5B\uC740 \uC2E0\uBE44\uD568 \uADF8 \uC790\uCCB4\uC600\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uCC98\uC74C \uBCF4\uB294 \uBE5B\uC758 \uAE30\uB465\uC5D0 \uAE5C\uC9DD \uB180\uB790\uB2E4.\uB3D9\uC2DC\uC5D0 \uC5C4\uCCAD\uB09C \uD638\uAE30\uC2EC\uB3C4 \uC0DD\uACA8\uB0AC\uB2E4.\uBCC0 \uD568\uC5C6\uB294 \uD558\uB8E8\uD558\uB8E8\uC5D0 \uC9C8\uB9B0 \uB098\uC5D0\uAC8C \uB0AE\uC120 \uBE5B\uC740 \uC2E0\uBE44\uD568 \uADF8 \uC790\uCCB4\uC600\uB2E4.",
+    "locations": [
+      {
+        "page": 23,
+        "regions": [
+          {
+            "a": {
+              "x": 0.12645794966236956,
+              "y": 0.2647898816809465
+            },
+            "b": {
+              "x": 0.901780233271946,
+              "y": 0.2647898816809465
+            },
+            "c": {
+              "x": 0.901780233271946,
+              "y": 0.28518971848225216
+            },
+            "d": {
+              "x": 0.12645794966236956,
+              "y": 0.28518971848225216
+            }
+          },
+          {
+            "a": {
+              "x": 0.09821976672805402,
+              "y": 0.2937576499388005
+            },
+            "b": {
+              "x": 0.7513812154696132,
+              "y": 0.29294165646674825
+            },
+            "c": {
+              "x": 0.7513812154696132,
+              "y": 0.3157894736842105
+            },
+            "d": {
+              "x": 0.09821976672805402,
+              "y": 0.31660546715626275
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "tags": null,
+    "reviewOnly": false
+  }
+}

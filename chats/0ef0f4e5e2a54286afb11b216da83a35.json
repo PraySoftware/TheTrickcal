@@ -1,0 +1,72 @@
+{
+  "id": "0ef0f4e5-e2a5-4286-afb1-1b216da83a35",
+  "sentenceId": "21:0.124002:0.415341:0.179251:0.021624:0",
+  "task": 0,
+  "source": "\uCC98\uC74C\uC5D4\uC990\uAC70\uC6E0\uB2E4 \uC5B8\uC81C\uBD80\uD130\uC778\uC9C0 \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB098\uB294 \uC790\uC5F0\uC2A4\uB7FD\uAC8C \uC874\uC7AC\uD588\uB2E4.",
+  "paddle": "\uCC98\uC74C\uC5D4\uC990\uAC70\uC6E0\uB2E4 \uC5B8\uC81C\uBD80\uD130\uC778\uC9C0 \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB098\uB294 \uC790\uC5F0\uC2A4\uB7FD\uAC8C \uC874\uC7AC\uD588\uB2E4. \uB69C\uB837\uD558\uAC8C \uC0DD\uAC01\uC744\uD560",
+  "surya": "\uCC98\uC74C\uC5D4 \uC990\uAC70\uC6E0\uB2E4. \uC5B8\uC81C\uBD80\uD130\uC778\uC9C0 \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB098\uB294 \uC790\uC5F0\uC2A4\uB7FD\uAC8C \uC874\uC7AC\uD588\uB2E4.",
+  "targetLanguage": "",
+  "instructions": "\u4F60\u8D1F\u8D23\u6821\u5BF9 OCR\u3002\u4EE5\u9009\u533A\u56FE\u50CF\u4E3A\u51C6\uFF0C\u6BD4\u8F83 PaddleOCR \u548C Surya\uFF0C\u4FDD\u6301\u539F\u8BED\u8A00\u548C\u6807\u70B9\u3002\u7ED9\u51FA\u6700\u53EF\u80FD\u7684\u6B63\u786E\u539F\u6587\u4E0E\u4E2D\u6587\u7406\u7531\uFF0C\u6307\u51FA\u770B\u4E0D\u6E05\u7684\u5B57\uFF0C\u4E0D\u8981\u51ED\u7A7A\u8865\u5199\u3002",
+  "imageLocations": [
+    {
+      "page": 21,
+      "regions": [
+        {
+          "a": {
+            "x": 0.1240024554941682,
+            "y": 0.4153406772745818
+          },
+          "b": {
+            "x": 0.3032535297728668,
+            "y": 0.4153406772745818
+          },
+          "c": {
+            "x": 0.3032535297728668,
+            "y": 0.4369645042839657
+          },
+          "d": {
+            "x": 0.1240024554941682,
+            "y": 0.4369645042839657
+          }
+        },
+        {
+          "a": {
+            "x": 0.1368937998772253,
+            "y": 0.4459404324765402
+          },
+          "b": {
+            "x": 0.6860949347137192,
+            "y": 0.4459404324765402
+          },
+          "c": {
+            "x": 0.6860949347137192,
+            "y": 0.46674826601387187
+          },
+          "d": {
+            "x": 0.1368937998772253,
+            "y": 0.46674826601387187
+          }
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "question": "\u8BF7\u5224\u65AD\u54EA\u79CD\u8BFB\u6CD5\u7B26\u5408\u56FE\u50CF\uFF0C\u5E76\u89E3\u91CA\u3002",
+      "reply": {
+        "answer": "\u5E94\u4EE5 Surya \u7684\u8BFB\u6CD5\u4E3A\u51C6\uFF1BPaddleOCR \u6F0F\u4E86\u7B2C\u4E00\u53E5\u7684\u7A7A\u683C\u548C\u53E5\u70B9\uFF0C\u5E76\u628A\u9009\u533A\u5916\u6587\u5B57\u4E5F\u5E26\u5165\u4E86\u3002",
+        "options": [
+          {
+            "text": "\uCC98\uC74C\uC5D4 \uC990\uAC70\uC6E0\uB2E4. \uC5B8\uC81C\uBD80\uD130\uC778\uC9C0 \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB098\uB294 \uC790\uC5F0\uC2A4\uB7FD\uAC8C \uC874\uC7AC\uD588\uB2E4.",
+            "explanation": "\u56FE\u50CF\u7B2C\u4E00\u884C\u6E05\u695A\u663E\u793A\u201C\uCC98\uC74C\uC5D4 \uC990\uAC70\uC6E0\uB2E4.\u201D\uFF0C\u8BCD\u95F4\u6709\u7A7A\u683C\u4E14\u53E5\u672B\u6709\u53E5\u70B9\uFF1B\u7B2C\u4E8C\u884C\u4E0E\u201C\uC5B8\uC81C\uBD80\uD130\uC778\uC9C0 \uBAA8\uB974\uACA0\uC9C0\uB9CC \uB098\uB294 \uC790\uC5F0\uC2A4\uB7FD\uAC8C \uC874\uC7AC\uD588\uB2E4.\u201D\u5B8C\u5168\u543B\u5408\u3002PaddleOCR \u7684\u201C\uCC98\uC74C\uC5D4\uC990\uAC70\uC6E0\uB2E4\u201D\u7F3A\u5C11\u7A7A\u683C\u548C\u53E5\u70B9\uFF0C\u4E14\u201C\uB69C\uB837\uD558\uAC8C \uC0DD\uAC01\uC744\uD560\u201D\u672A\u51FA\u73B0\u5728\u8FD9\u4E24\u5F20\u9009\u533A\u56FE\u4E2D\u3002"
+          }
+        ]
+      },
+      "attachments": null,
+      "access": null,
+      "agentScopePage": null
+    }
+  ],
+  "updatedAt": "2026-12-06T13:46:04.6648594\u002B00:00",
+  "context": []
+}

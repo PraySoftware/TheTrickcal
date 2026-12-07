@@ -1,0 +1,56 @@
+{
+  "id": "24:0.105586:0.323541:0.279312:0.017136:0",
+  "value": {
+    "page": 24,
+    "anchor": {
+      "a": {
+        "x": 0.10558624923265807,
+        "y": 0.32354141166870665
+      },
+      "b": {
+        "x": 0.3848987108655617,
+        "y": 0.32354141166870665
+      },
+      "c": {
+        "x": 0.3848987108655617,
+        "y": 0.34067727458180336
+      },
+      "d": {
+        "x": 0.10558624923265807,
+        "y": 0.34067727458180336
+      }
+    },
+    "originalText": null,
+    "translation": null,
+    "originalRecognition": "\u0022ENGINE EN ENGINE EN ENGINEERIE EN ENGINEERIE EN ENGINEERIE EN ENGINEERIE EN ENGINEERIE EN ENGINEERIE",
+    "locations": [
+      {
+        "page": 24,
+        "regions": [
+          {
+            "a": {
+              "x": 0.10558624923265807,
+              "y": 0.32354141166870665
+            },
+            "b": {
+              "x": 0.3848987108655617,
+              "y": 0.32354141166870665
+            },
+            "c": {
+              "x": 0.3848987108655617,
+              "y": 0.34067727458180336
+            },
+            "d": {
+              "x": 0.10558624923265807,
+              "y": 0.34067727458180336
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": false,
+    "isDeleted": true,
+    "tags": null,
+    "reviewOnly": true
+  }
+}
