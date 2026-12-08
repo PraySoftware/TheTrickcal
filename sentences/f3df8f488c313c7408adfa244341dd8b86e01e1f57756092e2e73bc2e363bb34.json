@@ -1,0 +1,110 @@
+{
+  "id": "35:0.133211:0.387189:0.775322:0.018360:0",
+  "value": {
+    "page": 35,
+    "anchor": {
+      "a": {
+        "x": 0.13321055862492326,
+        "y": 0.3871889024887801
+      },
+      "b": {
+        "x": 0.9085328422344997,
+        "y": 0.3871889024887801
+      },
+      "c": {
+        "x": 0.9085328422344997,
+        "y": 0.4055487556099551
+      },
+      "d": {
+        "x": 0.13321055862492326,
+        "y": 0.4055487556099551
+      }
+    },
+    "originalText": "\uC5D0\uB9B0\uC740 \uB0B4\uAC00 \uC774\uC81C\uAECF \uB4E3\uC9C0 \uBABB\uD55C \uD070\uC18C\uB9AC\uB97C \uC9C0\uB974\uBA70 \uB0A0\uB6F0\uC5C8\uB2E4. \uBD88 \uAEBC\uC9C4 \uB098\uBB34\uD1A0 \uB9C9\uC744 \uD638\uCF8C\uD55C \uBC1C\uCC28\uAE30\uB85C \uB0A0\uB824\uBC84\uB9AC\uB354\uB2C8 \uC8C4 \uC5C6\uB294 \uB098\uBB34\uB97C \uC8FC\uBA39\uC73C\uB85C \uD37D\uD37D \uC18C\uB9AC \uB098\uAC8C \uD6C4\uB824\uCCE4\uB2E4. \uADF8\uB9AC\uACE0 \uB098\uB294 \uADF8 \uBAA8\uC2B5\uC744 \uBCF4\uACE0 \uC6C3\uB2E4\uAC00 \uC624\uB79C\uB9CC\uC5D0 \uB3CC\uBA69\uC774\uB97C \uB9DE\uC558\uB2E4. \uC5D0 \uB9B0\uC740 \uB35C\uB35C \uB5A0\uB294 \uB098\uC5D0\uAC8C \uC6C3\uC73C\uBA70 \uB098\uBB47\uAC00\uC9C0\uB97C \uB0B4\uBC00\uC5C8\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uC5D0\uB9B0\uC740 \uB0B4\uAC00 \uC774\uC81C\uAECF \uB4E3\uC9C0 \uBABB\uD55C \uD070\uC18C\uB9AC\uB97C \uC9C0\uB974\uBA70 \uB0A0\uB6F0\uC5C8\uB2E4.\uBD88 \uAEBC\uC9C4 \uB098\uBB34\uD1A0 \uB9C9\uC744 \uD638\uCF8C\uD55C \uBC1C\uCC28\uAE30\uB85C \uB0A0\uB824\uBC84\uB9AC\uB354\uB2C8 \uC8C4 \uC5C6\uB294 \uB098\uBB34\uB97C \uC8FC\uBA39\uC73C\uB85C \uD37D\uD53D \uC18C\uB9AC \uB098\uAC8C \uD6C4\uB824\uCCE4\uB2E4.\uADF8\uB9AC\uACE0 \uB098\uB294 \uADF8 \uBAA8\uC2B5\uC744 \uBCF4\uACE0 \uC6C3\uB2E4\uAC00 \uC624\uB79C\uB9CC\uC5D0 \uB3CC\uBA69\uC774\uB97C \uB9DE\uC558\uB2E4.\uC5D0 \uB9B0\uC740 \uB35C\uB35C \uB5A0\uB294 \uB098\uC5D0\uAC8C \uC6C3\uC73C\uBA70 \uB098\uBB47\uAC00\uC9C0\uB97C \uB0B4\uBC00\uC5C8\uB2E4.",
+    "locations": [
+      {
+        "page": 35,
+        "regions": [
+          {
+            "a": {
+              "x": 0.13321055862492326,
+              "y": 0.3871889024887801
+            },
+            "b": {
+              "x": 0.9085328422344997,
+              "y": 0.3871889024887801
+            },
+            "c": {
+              "x": 0.9085328422344997,
+              "y": 0.4055487556099551
+            },
+            "d": {
+              "x": 0.13321055862492326,
+              "y": 0.4055487556099551
+            }
+          },
+          {
+            "a": {
+              "x": 0.10620012277470842,
+              "y": 0.41615667074663404
+            },
+            "b": {
+              "x": 0.9085328422344997,
+              "y": 0.41615667074663404
+            },
+            "c": {
+              "x": 0.9085328422344997,
+              "y": 0.4369645042839657
+            },
+            "d": {
+              "x": 0.10620012277470842,
+              "y": 0.4369645042839657
+            }
+          },
+          {
+            "a": {
+              "x": 0.10620012277470842,
+              "y": 0.4467564259485924
+            },
+            "b": {
+              "x": 0.9097605893186004,
+              "y": 0.4467564259485924
+            },
+            "c": {
+              "x": 0.9097605893186004,
+              "y": 0.4675642594859241
+            },
+            "d": {
+              "x": 0.10620012277470842,
+              "y": 0.4675642594859241
+            }
+          },
+          {
+            "a": {
+              "x": 0.10865561694290976,
+              "y": 0.4773561811505508
+            },
+            "b": {
+              "x": 0.6482504604051565,
+              "y": 0.4773561811505508
+            },
+            "c": {
+              "x": 0.6482504604051565,
+              "y": 0.4981640146878825
+            },
+            "d": {
+              "x": 0.10865561694290976,
+              "y": 0.4981640146878825
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "tags": null,
+    "reviewOnly": false
+  }
+}

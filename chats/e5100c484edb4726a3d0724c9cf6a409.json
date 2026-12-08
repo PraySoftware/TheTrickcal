@@ -1,0 +1,72 @@
+{
+  "id": "e5100c48-4edb-4726-a3d0-724c9cf6a409",
+  "sentenceId": "38:0.073051:0.472052:0.801719:0.022848:0",
+  "task": 0,
+  "source": "\uC560\uCD08\uC5D0 \uB098\uB294 \uC74C\uC2DD\uC744 \uBA39\uB294\uB2E4\uB294 \uAC1C\uB150\uC774 \uB0AE\uC124\uC5C8\uB2E4.\uB098\uB294 \uBA39\uC9C0 \uC54A\uC544\uB3C4 \uC0AC\uB294 \uB370 \uBB38 \uC81C\uAC00 \uC5C6\uC5C8\uB2E4.",
+  "paddle": "\uC560\uCD08\uC5D0 \uB098\uB294 \uC74C\uC2DD\uC744 \uBA39\uB294\uB2E4\uB294 \uAC1C\uB150\uC774 \uB0AE\uC124\uC5C8\uB2E4.\uB098\uB294 \uBA39\uC9C0 \uC54A\uC544\uB3C4 \uC0AC\uB294 \uB370 \uBB38 \uAC00 \uC5C6\uC5C8\uB2E4.",
+  "surya": "\uC560\uCD08\uC5D0 \uB098\uB294 \uC74C\uC2DD\uC744 \uBA39\uB294\uB2E4\uB294 \uAC1C\uB150\uC774 \uB0AF\uC124\uC5C8\uB2E4. \uB098\uB294 \uBA39\uC9C0 \uC54A\uC544\uB3C4 \uC0AC\uB294 \uB370 \uBB38 \uC81C\uAC00 \uC5C6\uC5C8\uB2E4.",
+  "targetLanguage": "",
+  "instructions": "\u4F60\u8D1F\u8D23\u6821\u5BF9 OCR\u3002\u4EE5\u9009\u533A\u56FE\u50CF\u4E3A\u51C6\uFF0C\u6BD4\u8F83 PaddleOCR \u548C Surya\uFF0C\u4FDD\u6301\u539F\u8BED\u8A00\u548C\u6807\u70B9\u3002\u7ED9\u51FA\u6700\u53EF\u80FD\u7684\u6B63\u786E\u539F\u6587\u4E0E\u4E2D\u6587\u7406\u7531\uFF0C\u6307\u51FA\u770B\u4E0D\u6E05\u7684\u5B57\uFF0C\u4E0D\u8981\u51ED\u7A7A\u8865\u5199\u3002",
+  "imageLocations": [
+    {
+      "page": 38,
+      "regions": [
+        {
+          "a": {
+            "x": 0.07305095150399017,
+            "y": 0.4720522235822113
+          },
+          "b": {
+            "x": 0.8747697974217311,
+            "y": 0.474500203998368
+          },
+          "c": {
+            "x": 0.8747697974217311,
+            "y": 0.4949000407996736
+          },
+          "d": {
+            "x": 0.07305095150399017,
+            "y": 0.4924520603835169
+          }
+        },
+        {
+          "a": {
+            "x": 0.08287292817679558,
+            "y": 0.5026519787841697
+          },
+          "b": {
+            "x": 0.2136484550849192,
+            "y": 0.5026519787841697
+          },
+          "c": {
+            "x": 0.2136484550849192,
+            "y": 0.5246838025295798
+          },
+          "d": {
+            "x": 0.08287292817679558,
+            "y": 0.5246838025295798
+          }
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "question": "\u8BF7\u5224\u65AD\u54EA\u79CD\u8BFB\u6CD5\u7B26\u5408\u56FE\u50CF\uFF0C\u5E76\u89E3\u91CA\u3002",
+      "reply": {
+        "answer": "\u56FE\u50CF\u5BF9\u5E94\u539F\u6587\u5E94\u4E3A\uFF1A\uC560\uCD08\uC5D0 \uB098\uB294 \uC74C\uC2DD\uC744 \uBA39\uB294\uB2E4\uB294 \uAC1C\uB150\uC774 \uB0AF\uC124\uC5C8\uB2E4. \uB098\uB294 \uBA39\uC9C0 \uC54A\uC544\uB3C4 \uC0AC\uB294 \uB370 \uBB38\uC81C\uAC00 \uC5C6\uC5C8\uB2E4. \u5176\u4E2D\u201C\uB0AF\uC124\uC5C8\uB2E4\u201D\u4E0D\u662F\u201C\uB0AE\uC124\uC5C8\uB2E4\u201D\uFF1B\u201C\uBB38\uC81C\uAC00 \uC5C6\uC5C8\uB2E4\u201D\u662F\u4E00\u4E2A\u8BCD\uFF0CSurya \u7684\u201C\uBB38 \uC81C\uAC00\u201D\u53EA\u662F\u628A\u201C\uBB38\uC81C\uAC00\u201D\u5728 OCR \u4E2D\u9519\u8BEF\u5730\u65AD\u5F00\u4E86\uFF0CPaddleOCR \u7684\u201C\uBB38 \uAC00 \uC5C6\uC5C8\uB2E4\u201D\u5219\u6F0F\u8BC6\u4E86\u201C\uC81C\u201D\u3002",
+        "options": [
+          {
+            "text": "\uC560\uCD08\uC5D0 \uB098\uB294 \uC74C\uC2DD\uC744 \uBA39\uB294\uB2E4\uB294 \uAC1C\uB150\uC774 \uB0AF\uC124\uC5C8\uB2E4. \uB098\uB294 \uBA39\uC9C0 \uC54A\uC544\uB3C4 \uC0AC\uB294 \uB370 \uBB38\uC81C\uAC00 \uC5C6\uC5C8\uB2E4.",
+            "explanation": "\u7B2C\u4E00\u5F20\u56FE\u6E05\u695A\u663E\u793A\u201C\uB0AF\uC124\uC5C8\uB2E4\u201D\uFF0C\u4E0D\u662F\u201C\uB0AE\uC124\uC5C8\uB2E4\u201D\u3002\u7B2C\u4E8C\u5F20\u56FE\u663E\u793A\u201C\uC81C\uAC00 \uC5C6\uC5C8\uB2E4.\u201D\uFF0C\u4E0E\u7B2C\u4E00\u5F20\u672B\u5C3E\u7684\u201C\uBB38\u201D\u5408\u4E3A\u201C\uBB38\uC81C\uAC00 \uC5C6\uC5C8\uB2E4.\u201D\u3002Surya \u9664\u201C\uBB38 \uC81C\uAC00\u201D\u591A\u51FA\u7A7A\u683C\u5916\u57FA\u672C\u6B63\u786E\uFF1BPaddleOCR \u5C06\u201C\uB0AF\u201D\u8BEF\u4F5C\u201C\uB0AE\u201D\uFF0C\u5E76\u6F0F\u6389\u201C\uC81C\u201D\u3002"
+          }
+        ]
+      },
+      "attachments": null,
+      "access": null,
+      "agentScopePage": null
+    }
+  ],
+  "updatedAt": "2026-12-08T03:37:02.6534471\u002B00:00",
+  "context": []
+}
