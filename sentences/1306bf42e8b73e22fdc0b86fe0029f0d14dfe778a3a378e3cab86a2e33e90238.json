@@ -1,0 +1,56 @@
+{
+  "id": "layout:b95ff2d251da4fb4a291ecff0cab5bd1:0",
+  "value": {
+    "page": 58,
+    "anchor": {
+      "a": {
+        "x": 0.12645794966236956,
+        "y": 0.6226030191758466
+      },
+      "b": {
+        "x": 0.8605454704902218,
+        "y": 0.6226030191758466
+      },
+      "c": {
+        "x": 0.8605454704902218,
+        "y": 0.6470828233374133
+      },
+      "d": {
+        "x": 0.12645794966236956,
+        "y": 0.6470828233374133
+      }
+    },
+    "originalText": null,
+    "translation": null,
+    "originalRecognition": "\uC624\uB79C\uB9CC\uC5D0 \uB9CC\uB09C\uC5D0\uB9B0\uC740 \uBC14\uB85C \uC5B4\uC81C \uB9CC\uB0AC\uB358\uAC83\uCC98\uB7FC\uC790\uC5F0\uC2A4\uB7FD\uAC8C \uBC18\uC751\uD588\uB2E4.",
+    "locations": [
+      {
+        "page": 58,
+        "regions": [
+          {
+            "a": {
+              "x": 0.12645794966236956,
+              "y": 0.6226030191758466
+            },
+            "b": {
+              "x": 0.8605454704902218,
+              "y": 0.6226030191758466
+            },
+            "c": {
+              "x": 0.8605454704902218,
+              "y": 0.6470828233374133
+            },
+            "d": {
+              "x": 0.12645794966236956,
+              "y": 0.6470828233374133
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "tags": null,
+    "reviewOnly": false
+  }
+}

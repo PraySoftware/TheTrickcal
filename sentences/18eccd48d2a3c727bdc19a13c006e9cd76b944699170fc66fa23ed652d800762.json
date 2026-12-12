@@ -1,0 +1,56 @@
+{
+  "id": "layout:ccc5d4a12c0e4ae4bb5fab63ea9242cb:5",
+  "value": {
+    "page": 56,
+    "anchor": {
+      "a": {
+        "x": 0.25618571553851743,
+        "y": 0.6870665034679723
+      },
+      "b": {
+        "x": 0.7231722646087287,
+        "y": 0.6870665034679723
+      },
+      "c": {
+        "x": 0.7231722646087287,
+        "y": 0.7074663402692778
+      },
+      "d": {
+        "x": 0.25618571553851743,
+        "y": 0.7074663402692778
+      }
+    },
+    "originalText": "\uB9CE\uC740 \uD480\uACFC \uB098\uBB34\uAC00 \uC5BC\uC5B4 \uC8FD\uB294\uB370\uB3C4 \uBC84\uD2F0\uACE0 \uC788\uC5C8\uB2E4",
+    "translation": null,
+    "originalRecognition": "\uB9CE\uC740 \uD480\uACFC \uB098\uBB34\uAC00 \uC5BC\uC5B4 \uC8FD\uB294\uB370\uB3C4 \uBC84\uD2F0\uACE0 \uC788\uC5C8\uB2E4.",
+    "locations": [
+      {
+        "page": 56,
+        "regions": [
+          {
+            "a": {
+              "x": 0.25618571553851743,
+              "y": 0.6870665034679723
+            },
+            "b": {
+              "x": 0.7231722646087287,
+              "y": 0.6870665034679723
+            },
+            "c": {
+              "x": 0.7231722646087287,
+              "y": 0.7074663402692778
+            },
+            "d": {
+              "x": 0.25618571553851743,
+              "y": 0.7074663402692778
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "tags": null,
+    "reviewOnly": false
+  }
+}

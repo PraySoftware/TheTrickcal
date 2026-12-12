@@ -1,0 +1,74 @@
+{
+  "id": "46:0.111111:0.773970:0.780233:0.024072:0",
+  "value": {
+    "page": 46,
+    "anchor": {
+      "a": {
+        "x": 0.1111111111111111,
+        "y": 0.7747858017135862
+      },
+      "b": {
+        "x": 0.8913443830570903,
+        "y": 0.773969808241534
+      },
+      "c": {
+        "x": 0.8913443830570903,
+        "y": 0.7972256221950225
+      },
+      "d": {
+        "x": 0.1111111111111111,
+        "y": 0.7980416156670747
+      }
+    },
+    "originalText": "\uAC00\uB054\uC529 \uC5D0\uB9B0\uC740 \uB0B4\uAC00 \uC774\uD574\uD558\uC9C0 \uBABB\uD560 \uC7A5\uB09C\uC744 \uCE58\uBA70 \uD63C\uC790 \uC6C3\uC5C8\uB2E4. \uB0B4\uAC00 \uBA4D\uCCAD\uD558 \uAC8C \uBC14\uB77C\uBCF4\uACE0 \uC788\uC73C\uBA74 \uBBF8\uC548\uD558\uB2E4\uACE0 \uC0AC\uACFC\uD558\uBA74\uC11C\uB3C4 \uC228\uC8FD\uC5EC \uC6C3\uACE4 \uD588\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uAC00\uB054\uC529 \uC5D0\uB9B0\uC740\uB0B4\uAC00\uC774\uD574\uD558\uC9C0 \uBABB\uD560 \uC7A5\uB09C\uC744 \uCE58\uBA70 \uD63C\uC790 \uC6C3\uC5C8\uB2E4.\uB0B4\uAC00 \uBA4D\uCCAD\uD558 \uAC8C \uBC14\uB77C\uBCF4\uACE0 \uC788\uC73C\uBA74 \uBBF8\uC548\uD558\uB2E4\uACE0 \uC0AC\uACFC\uD558\uBA74\uC11C\uB3C4 \uC228\uC8FD\uC5EC \uC6C3\uACE4 \uD588\uB2E4.",
+    "locations": [
+      {
+        "page": 46,
+        "regions": [
+          {
+            "a": {
+              "x": 0.1111111111111111,
+              "y": 0.7747858017135862
+            },
+            "b": {
+              "x": 0.8913443830570903,
+              "y": 0.773969808241534
+            },
+            "c": {
+              "x": 0.8913443830570903,
+              "y": 0.7972256221950225
+            },
+            "d": {
+              "x": 0.1111111111111111,
+              "y": 0.7980416156670747
+            }
+          },
+          {
+            "a": {
+              "x": 0.08778391651319828,
+              "y": 0.8062015503875969
+            },
+            "b": {
+              "x": 0.7526089625537139,
+              "y": 0.8062015503875969
+            },
+            "c": {
+              "x": 0.7526089625537139,
+              "y": 0.8270093839249286
+            },
+            "d": {
+              "x": 0.08778391651319828,
+              "y": 0.8270093839249286
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "tags": null,
+    "reviewOnly": false
+  }
+}
