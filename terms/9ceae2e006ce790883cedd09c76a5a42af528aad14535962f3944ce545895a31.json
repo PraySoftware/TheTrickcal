@@ -1,0 +1,87 @@
+{
+  "id": "term-e0fbdfe1e7ad",
+  "kind": 5,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uB9C8\uBC95 \uC0DD\uBA85\uCCB4\uC758",
+    "lemma": "\uB9C8\uBC95 \uC0DD\uBA85\uCCB4",
+    "nativePos": "NNG NNG\u002BJKG",
+    "upos": "NOUN",
+    "aliases": [],
+    "variants": [
+      "\uB9C8\uBC95 \uC0DD\uBA85\uCCB4\uC758"
+    ],
+    "safeAliases": [],
+    "safeVariants": [
+      "\uB9C8\uBC95 \uC0DD\uBA85\uCCB4\uC758"
+    ]
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u9B54\u6CD5\u751F\u547D\u4F53",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u9B54\u6CD5\u751F\u547D\u4F53",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Magical Lifeform",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 37,
+      "sentenceId": "37:box:b2fdd11e5b7f45398658d0ef07d8f5a7",
+      "excerpt": "\uC5D0\uB9B0\uC774 \uADF8\uB807\uAC8C \uB9D0\uD588\uAE30\uC5D0 \uB0B4\uAC00 \uCC3D\uC870\uD55C \uB9C8\uBC95 \uC0DD\uBA85\uCCB4\uC758 \uC774\uB984\uC740 \u2018\uBD80\uB974\uC2A4\uD0C0\u2019\uC640 \u2018\uC815\uC218\uAE30\u2019\uAC00 \uB418\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 20,
+      "surface": "\uB9C8\uBC95 \uC0DD\uBA85\uCCB4\uC758",
+      "nativePos": "NNG NNG\u002BJKG",
+      "basis": "Kiwi \u00B7 \u5B9A\u4E49\u6216\u6280\u80FD\u7ED3\u6784\u4E2D\u7684\u590D\u5408\u540D\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4F5C\u54C1\u7279\u6709\u8BBE\u5B9A\u4E2D\u7684\u9020\u7269\u7C7B\u522B\uFF0C\u5177\u6709\u660E\u786E\u8BBE\u5B9A\u5B9A\u4E49\u3002"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u5B9A\u4E49\u6216\u6280\u80FD\u7ED3\u6784\u4E2D\u7684\u590D\u5408\u540D\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4F5C\u54C1\u7279\u6709\u8BBE\u5B9A\u4E2D\u7684\u9020\u7269\u7C7B\u522B\uFF0C\u5177\u6709\u660E\u786E\u8BBE\u5B9A\u5B9A\u4E49\u3002",
+      "detail": "NNG NNG\u002BJKG \u00B7 \u672C\u6B21 1 \u5904 \u00B7 1 \u9875 \u00B7 91%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:25:50.0886329\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:25:50.0886392\u002B00:00",
+  "confidence": 0.907,
+  "frequency": 1,
+  "contextSampleCount": 1,
+  "isConfirmed": true
+}

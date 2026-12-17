@@ -1,0 +1,93 @@
+{
+  "id": "term-ce52d09473f2",
+  "kind": 0,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC815\uC218\uAE30",
+    "lemma": "\uC815\uC218\uAE30",
+    "nativePos": "NNG",
+    "upos": "NOUN",
+    "aliases": [],
+    "variants": [],
+    "safeAliases": [],
+    "safeVariants": []
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u51C0\u6C34\u5668",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u6D44\u6C34\u5668",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Water Purifier",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 37,
+      "sentenceId": "layout:1679e0a363bd4262a3dbd27be1edf3bd:0",
+      "excerpt": "\u201C\uC640~! \uC774\uAC70 \uC644\uC804 \uBD80\uB974\uC2A4\uD0C0\uB791 \uC815\uC218\uAE30\uB124.\u201D",
+      "translationExcerpt": null,
+      "start": 17,
+      "surface": "\uC815\uC218\uAE30",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4E0E\uBD80\uB974\uC2A4\uD0C0\u5E76\u5217\u7684\u9B54\u6CD5\u751F\u547D\u4F53\u540D\uFF0C\u867D\u4E3A\u666E\u901A\u8BCD\u4F46\u4F5C\u54C1\u5185\u88AB\u660E\u786E\u547D\u540D\u3002"
+    },
+    {
+      "page": 37,
+      "sentenceId": "37:box:b2fdd11e5b7f45398658d0ef07d8f5a7",
+      "excerpt": "\uC5D0\uB9B0\uC774 \uADF8\uB807\uAC8C \uB9D0\uD588\uAE30\uC5D0 \uB0B4\uAC00 \uCC3D\uC870\uD55C \uB9C8\uBC95 \uC0DD\uBA85\uCCB4\uC758 \uC774\uB984\uC740 \u2018\uBD80\uB974\uC2A4\uD0C0\u2019\uC640 \u2018\uC815\uC218\uAE30\u2019\uAC00 \uB418\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 41,
+      "surface": "\uC815\uC218\uAE30",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u5F15\u53F7\u6807\u8BB0 \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4E0E\uBD80\uB974\uC2A4\uD0C0\u5E76\u5217\u7684\u9B54\u6CD5\u751F\u547D\u4F53\u540D\uFF0C\u867D\u4E3A\u666E\u901A\u8BCD\u4F46\u4F5C\u54C1\u5185\u88AB\u660E\u786E\u547D\u540D\u3002"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u5F15\u53F7\u6807\u8BB0 \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4E0E\uBD80\uB974\uC2A4\uD0C0\u5E76\u5217\u7684\u9B54\u6CD5\u751F\u547D\u4F53\u540D\uFF0C\u867D\u4E3A\u666E\u901A\u8BCD\u4F46\u4F5C\u54C1\u5185\u88AB\u660E\u786E\u547D\u540D\u3002",
+      "detail": "NNG \u00B7 \u672C\u6B21 2 \u5904 \u00B7 1 \u9875 \u00B7 99%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:23:26.7363261\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:23:26.7363322\u002B00:00",
+  "confidence": 0.99,
+  "frequency": 2,
+  "contextSampleCount": 2,
+  "isConfirmed": true
+}

@@ -1,0 +1,83 @@
+{
+  "id": "term-ae6c6001c85c",
+  "kind": 0,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC120\uD48D\uAE30",
+    "lemma": "\uC120\uD48D\uAE30",
+    "nativePos": "NNG",
+    "upos": "NOUN",
+    "aliases": [],
+    "variants": [],
+    "safeAliases": [],
+    "safeVariants": []
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u7535\u98CE\u6247",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u6247\u98A8\u6A5F",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Electric Fan",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 37,
+      "sentenceId": "37:box:122777dc66854b12b0f5f7534afc4b4b",
+      "excerpt": "\uAC01\uAE30 \u2018\uC120\uD48D\uAE30\u2019\uC640 \u2018\uD2B8\uB799\uD130\u2019\uB77C\uB294 \uC774\uB984\uC774 \uBD99\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 4,
+      "surface": "\uC120\uD48D\uAE30",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u5F15\u53F7\u6807\u8BB0 \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4EE5\u5F15\u53F7\u660E\u786E\u547D\u540D\u7684\u751F\u547D\u4F53\u540D\uFF0C\u5C5E\u4E8E\u9700\u8981\u7EDF\u4E00\u8BD1\u6CD5\u7684\u4E13\u540D\u3002"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u5F15\u53F7\u6807\u8BB0 \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u4EE5\u5F15\u53F7\u660E\u786E\u547D\u540D\u7684\u751F\u547D\u4F53\u540D\uFF0C\u5C5E\u4E8E\u9700\u8981\u7EDF\u4E00\u8BD1\u6CD5\u7684\u4E13\u540D\u3002",
+      "detail": "NNG \u00B7 \u672C\u6B21 1 \u5904 \u00B7 1 \u9875 \u00B7 95%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:23:43.2064768\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:23:43.2064832\u002B00:00",
+  "confidence": 0.946,
+  "frequency": 1,
+  "contextSampleCount": 1,
+  "isConfirmed": true
+}

@@ -1,0 +1,111 @@
+{
+  "id": "77:box:2e7523e543ef49afa8edd53305091278",
+  "value": {
+    "page": 77,
+    "anchor": {
+      "a": {
+        "x": 0.1054091539528433,
+        "y": 0.7428571428571428
+      },
+      "b": {
+        "x": 0.9022191400832178,
+        "y": 0.7428571428571428
+      },
+      "c": {
+        "x": 0.9022191400832178,
+        "y": 0.7714285714285715
+      },
+      "d": {
+        "x": 0.1054091539528433,
+        "y": 0.7714285714285715
+      }
+    },
+    "originalText": "\uC5EC\uC655\uC774\uB77C \uC790\uCE6D\uD55C \uC694\uC815\uACFC \uB2E4\uB978 \uC694\uC815\uB4E4\uC5D0\uAC8C \uB0B4\uAC00 \uAE30\uB150\uC2DD\uC218\uC640 \uAC19\uC740 \uC874\uC7AC\uB77C\uB294 \uAC78 \uC774\uD574\uC2DC\uD0A4\uB294 \uB370 \uC624\uB79C \uC2DC\uAC04\uC774 \uD544\uC694\uD558\uC9C0 \uC54A\uC558\uB2E4. \uAE68\uB2EC\uC744 \uB54C\uAE4C\uC9C0 \uBB34\uB98E \uAFC7\uACE0 \uC190 \uB4E4\uAC8C \uD588\uB354\uB2C8 \uD558\uB8E8\uB3C4 \uC548 \uB418\uC5B4\uC11C \uB2E4\uB4E4 \uB0B4 \uC774\uB984\uC744 \uC678\uCCE4\uB2E4. \uC790\uC138\uAC00 \uD754\uB4E4\uB9AC\uBA74 \uBC14\uB85C \uB098\uBB34\uC904\uAE30\uB97C \uBED7\uC5B4 \uAC70\uAFB8\uB85C \uB9E4\uB2EC\uC544\uC8FC\uB2C8 \uB354\uC6B1 \uD6A8\uACFC\uAC00 \uC88B\uC558\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uC5EC\uC655\uC774\uB77C \uC790\uCE6D\uD55C \uC694\uC815\uACFC\uB2E4\uB978\uC694\uC815\uB4E4\uC5D0\uAC8C \uB0B4\uAC00 \uAE30\uB150\uC2DD\uC218\uC640 \uAC19\uC740\uC874\uC7AC\uB77C\uB294 \uAC78 \uC774\uD574\uC2DC\uD0A4\uB294\uB370 \uC624\uB79C\uC2DC\uAC04\uC774 \uD544\uC694\uD558\uC9C0\uC54A\uC558\uB2E4.\uAE68\uB2EC\uC744 \uB54C\uAE4C\uC9C0 \uBB34\uB98E\uB053\uACE0\uC190 \uB4E4\uAC8C \uD588\uB354\uB2C8 \uD558\uB8E8\uB3C4\uC548 \uB418\uC5B4\uC11C \uB2E4\uB4E4\uB0B4 \uC774\uB984\uC744 \uC678\uCCE4\uB2E4\uC790\uC138\uAC00 \uD754\uB4E4\uB9AC\uBA74 \uBC14\uB85C \uB098\uBB34\uC904\uAE30\uB97C \uBED4\uC5B4 \uAC70\uAFB8\uB85C \uB9E4\uB2EC\uC544\uC8FC\uB2C8 \uB354\uC6B1 \uD6A8\uACFC\uAC00 \uC88B\uC558\uB2E4.",
+    "locations": [
+      {
+        "page": 77,
+        "regions": [
+          {
+            "a": {
+              "x": 0.1054091539528433,
+              "y": 0.7428571428571428
+            },
+            "b": {
+              "x": 0.9022191400832178,
+              "y": 0.7428571428571428
+            },
+            "c": {
+              "x": 0.9022191400832178,
+              "y": 0.7714285714285715
+            },
+            "d": {
+              "x": 0.1054091539528433,
+              "y": 0.7714285714285715
+            }
+          },
+          {
+            "a": {
+              "x": 0.08529819694868242,
+              "y": 0.7755760368663595
+            },
+            "b": {
+              "x": 0.9022191400832178,
+              "y": 0.7755760368663595
+            },
+            "c": {
+              "x": 0.9022191400832178,
+              "y": 0.8004608294930875
+            },
+            "d": {
+              "x": 0.08529819694868242,
+              "y": 0.8004608294930875
+            }
+          },
+          {
+            "a": {
+              "x": 0.08737864077669905,
+              "y": 0.8064516129032258
+            },
+            "b": {
+              "x": 0.9029126213592233,
+              "y": 0.8064516129032258
+            },
+            "c": {
+              "x": 0.9029126213592233,
+              "y": 0.8331797235023042
+            },
+            "d": {
+              "x": 0.08737864077669905,
+              "y": 0.8331797235023042
+            }
+          },
+          {
+            "a": {
+              "x": 0.08668515950069348,
+              "y": 0.836405529953917
+            },
+            "b": {
+              "x": 0.694868238557559,
+              "y": 0.836405529953917
+            },
+            "c": {
+              "x": 0.694868238557559,
+              "y": 0.8640552995391705
+            },
+            "d": {
+              "x": 0.08668515950069348,
+              "y": 0.8640552995391705
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "selectionId": "2e7523e5-43ef-49af-a8ed-d53305091278",
+    "tags": null,
+    "reviewOnly": false
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "term-735150d247b4",
+  "kind": 4,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC778\uAC04",
+    "lemma": "\uC778\uAC04",
+    "nativePos": "NNG\u002BJKB",
+    "upos": "NOUN",
+    "aliases": [],
+    "variants": [
+      "\uC778\uAC04\uACFC",
+      "\uC778\uAC04\uC740",
+      "\uC778\uAC04\uC774",
+      "\uC778\uAC04\uC5D0",
+      "\uC778\uAC04\uCC98\uB7FC",
+      "\uC778\uAC04\uC744",
+      "\uC778\uAC04\uC73C\uB85C"
+    ],
+    "safeAliases": [],
+    "safeVariants": [
+      "\uC778\uAC04\uACFC",
+      "\uC778\uAC04\uC740",
+      "\uC778\uAC04\uC774",
+      "\uC778\uAC04\uC5D0",
+      "\uC778\uAC04\uCC98\uB7FC",
+      "\uC778\uAC04\uC744",
+      "\uC778\uAC04\uC73C\uB85C"
+    ]
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u4EBA\u7C7B",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u4EBA\u9593",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Human",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 25,
+      "sentenceId": "25:0.117864:0.567523:0.777778:0.021624:1",
+      "excerpt": "\uADF8\uC804\uAE4C\uC9C0\uB294 \uC11C\uB7FD\uB2E4\uB294 \uAC10\uC815\uB3C4 \uBAB0\uB790 \uACE0 \uB208\uBB3C\uC758 \uC874\uC7AC\uC870\uCC28 \uBAB0\uB790\uC9C0\uB9CC, \uC778\uAC04\uACFC \uBE44\uC2B7\uD55C \uBAB8\uC744 \uB9CC\uB4E4\uC5B4\uC11C \uADF8\uB7F0\uC9C0 \uB450 \uB208\uC5D0 \uC11C \uB208\uBB3C\uC774 \uD758\uB800\uB2E4.",
+      "translationExcerpt": null,
+      "start": 35,
+      "surface": "\uC778\uAC04\uACFC",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 34,
+      "sentenceId": "34:0.106200:0.412485:0.775936:0.020400:0",
+      "excerpt": "\uB098\uC640 \uB2E4\uB974\uAC8C \uC5D0\uB9B0\uC740 \uC0B4\uC544\uAC00\uB294\uB370 \uD544\uC694\uD55C \uAC8C \uB9CE\uC558\uB2E4. \uCC98\uC74C \uC5D0\uB9B0\uC744 \uBCF4\uC558\uC744 \uB54C \uC637\uC744 \uD53C\uBD80\uB85C \uCC29\uAC01\uD588\uC5C8\uB2E4. \uC778\uAC04\uC740 \uADF8\uB7F0 \uC637\uC774 \uC788\uC5B4\uC57C\uB9CC \uCCB4\uC628\uC744 \uC9C0\uD0AC \uC218 \uC788\uB2E4\uACE0 \uD588\uB2E4.",
+      "translationExcerpt": null,
+      "start": 55,
+      "surface": "\uC778\uAC04\uC740",
+      "nativePos": "NNG\u002BJX",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 34,
+      "sentenceId": "34:0.081031:0.472868:0.802947:0.022848:0",
+      "excerpt": "\uC637\uB9CC \uC788\uB2E4\uACE0 \uB05D\uB098\uC9C0 \uC54A\uC558\uB2E4.\uCD94\uC6B4 \uB0A0\uC5D0\uB294 \uBD88\uC758 \uC628\uAE30\uAC00 \uD544\uC694\uD588\uB2E4.\uB610 \uC5D0 \uB108\uC9C0\uB97C \uC5BB\uAE30 \uC704\uD574\uC11C \uC74C\uC2DD\uACFC \uBB3C\uB3C4 \uBA39\uC5B4\uC57C \uD588\uACE0,\uC74C\uC2DD\uC740 \uBD88\uB85C \uAD6C\uC6CC\uC11C \uBA39\uC5B4\uC57C \uD558 \uB294 \uAC8C \uB354 \uB9CE\uC558\uB2E4.\uCC38 \uBD88\uD3B8\uD558\uB2E4\uACE0 \uC0DD\uAC01\uD588\uB2E4.\uC5D0\uB9B0\uC740 \uADF8\uB7F0 \uAC8C \uC778\uAC04\uC774\uB7AC\uB2E4.\uC5B4\uCA0C \uB4E0 \uC5D0\uB9B0\uC774 \uC774 \uC232\uC5D0\uC11C \uC0B4\uAE30 \uC704\uD574\uC11C\uB294 \uB9CE\uC740 \uAC8C \uD544\uC694\uD588\uB2E4.\uADF8\uB7F0 \uC5D0\uB9B0\uC744 \uB0B4\uAC00 \uB3C4\uC640 \uC904 \uC218 \uC788\uC5C8\uACE0, \uC774\uAC74 \uADF8 \uACC4\uAE30\uAC00 \uB418\uB294 \uC77C\uC774\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 112,
+      "surface": "\uC778\uAC04",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 42,
+      "sentenceId": "42:box:84bc5587fab24c218b3d4761cab02fa3",
+      "excerpt": "\uB291\uB300\uAC00 \uBCF8\uB798 \uB0B4\uB358 \uC6B8\uC74C\uC18C\uB9AC\uBCF4\uB2E4 \uC778\uAC04\uC774 \uB291\uB300 \uD749\uB0B4\uB97C \uB0B4\uB294 \uC18C\uB9AC\uC5D0 \uAC00\uAE4C\uC6E0\uB2E4.",
+      "translationExcerpt": null,
+      "start": 17,
+      "surface": "\uC778\uAC04\uC774",
+      "nativePos": "NNG\u002BJKS",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 43,
+      "sentenceId": "43:box:9c8c0c014711432891188130f46f1cf0",
+      "excerpt": "\uB291\uB300\uAC00 \uC810\uC810 \uC778\uAC04\uC5D0 \uAC00\uAE4C\uC6CC\uC84C\uB2E4.",
+      "translationExcerpt": null,
+      "start": 7,
+      "surface": "\uC778\uAC04\uC5D0",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 43,
+      "sentenceId": "43:box:9cf276ecd15d4e979e0d8bb45bf8ddc8",
+      "excerpt": "\uC778\uAC04\uCC98\uB7FC \uBCC0\uD55C \uC0C8\uB07C\uB291\uB300\uB294 \uC5D0\uB9B0\uACFC \uB9CE\uC774 \uB2EE\uC544 \uC788\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 0,
+      "surface": "\uC778\uAC04\uCC98\uB7FC",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 50,
+      "sentenceId": "layout:0c6e02d4d4be4b9ea8716bae689c8445:0",
+      "excerpt": "\uC778\uAC04\uACFC \uBE44\uC2B7\uD558\uAC8C \uC0DD\uACBC\uC9C0\uB9CC \uD06C\uAE30\uB294 \uD6E8\uC52C \uC791\uC740 \uC544\uC774\uAC00 \uAFB8\uBB3C\uAC70\uB9AC\uACE0 \uC788\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 0,
+      "surface": "\uC778\uAC04\uACFC",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 50,
+      "sentenceId": "layout:d7a16fc67b1d4002a403044d3f38bd98:0",
+      "excerpt": "\uC21C\uAC04 \uC774\uBC88\uC5D0\uB3C4 \uC778\uAC04\uCC98\uB7FC \uB9CC\uB4E4\uC5B4\uC84C\uB2E4\uB294 \uC0AC\uC2E4\uC5D0 \uC2E4\uB9DD\uD588\uB2E4.",
+      "translationExcerpt": null,
+      "start": 8,
+      "surface": "\uC778\uAC04\uCC98\uB7FC",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 50,
+      "sentenceId": "50:0.127072:0.320685:0.779006:0.022032:0",
+      "excerpt": "\uC678\uBAA8\uB294 \uC778\uAC04\uC744 \uB2EE\uC558\uC9C0\uB9CC \uB098\uB97C \uC88B\uC544\uD558\uACE0 \uB530\uB978\uB2E4.",
+      "translationExcerpt": null,
+      "start": 4,
+      "surface": "\uC778\uAC04\uC744",
+      "nativePos": "NNG\u002BJKO",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 59,
+      "sentenceId": "layout:331a61a36c0f4d138ca5b1ba0fc7a875:1",
+      "excerpt": "\uC778 \uAC04\uB9CC \uADF8\uB7EC\uB294\uB370 \uAC00\uB054 \uC778\uAC04\uACFC \uAC00\uAE4C\uC6B4 \uB3D9\uBB3C\uC774 \uC8FD\uC5C8\uC744 \uB54C\uB3C4 \uADF8\uB807\uAC8C \uD574.",
+      "translationExcerpt": null,
+      "start": 13,
+      "surface": "\uC778\uAC04\uACFC",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 59,
+      "sentenceId": "layout:90ceef82ecd64823b747a358cb7fc836:1",
+      "excerpt": "\uC0C8\uB07C\uB291\uB300\uB97C \uC778\uAC04\uC73C\uB85C \uB9CC\uB4E4\uC5C8\uC744 \uB54C\uCC98\uB7FC \uC5BC\uC5B4\uBD99 \uB294 \uB290\uB08C\uC774\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 6,
+      "surface": "\uC778\uAC04\uC73C\uB85C",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    },
+    {
+      "page": 59,
+      "sentenceId": "59:0.116636:0.781722:0.773481:0.018360:0",
+      "excerpt": "\u201C\uC5EC\uAE34 \uB124\uAC00 \uC778\uAC04\uCC98\uB7FC \uB9CC\uB4E4\uC5C8\uB358 \uC0C8\uB07C\uB291\uB300\uC758 \uBB34\uB364\uC774\uC57C.",
+      "translationExcerpt": null,
+      "start": 7,
+      "surface": "\uC778\uAC04\uCC98\uB7FC",
+      "nativePos": "NNG\u002BJKB",
+      "basis": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u8BCD\u5F62\u5339\u914D \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u8DE8\u9875\u53CD\u590D\u6307\u4EE3\u4EBA\u7C7B\u8FD9\u4E00\u7269\u79CD/\u79CD\u65CF\uFF0C\u4E0E\u72FC\u7B49\u751F\u7269\u76F8\u5BF9\uFF0C\u9700\u7EDF\u4E00\u8BD1\u6CD5",
+      "detail": "NNG\u002BJKB \u00B7 \u672C\u6B21 12 \u5904 \u00B7 6 \u9875 \u00B7 99%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:30:52.3681628\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:30:52.3681703\u002B00:00",
+  "confidence": 0.99,
+  "frequency": 12,
+  "contextSampleCount": 12,
+  "isConfirmed": true
+}

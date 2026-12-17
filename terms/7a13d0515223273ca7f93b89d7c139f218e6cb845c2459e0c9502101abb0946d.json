@@ -1,0 +1,98 @@
+{
+  "id": "term-ed97eedd6103",
+  "kind": 0,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC560\uB9B0",
+    "lemma": "\uC560\uB9B0",
+    "nativePos": "NNP",
+    "upos": "PROPN",
+    "aliases": [],
+    "variants": [],
+    "safeAliases": [],
+    "safeVariants": []
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u7231\u7433",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u30A8\u30A2\u30EA\u30F3",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Aerin",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 28,
+      "sentenceId": "28:0.109269:0.837209:0.712707:0.020808:0",
+      "excerpt": "\u201C\uACC4\uC18D \u2018\uC598\u2019\uB2C8 \u2018\uB108\u2019\uB2C8 \uC774\uB807\uAC8C \uBD80\uB974\uAE34 \uBD88\uD3B8\uD558\uC796\uC544. \uB0B4 \uC774\uB984\uC740 \u2018\uC560\uB9B0\u2019\uC774\uC57C.\u201D",
+      "translationExcerpt": null,
+      "start": 36,
+      "surface": "\uC560\uB9B0",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u5F15\u53F7\u6807\u8BB0\u3001\u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u00B7 \u89D2\u8272\u81EA\u62A5\u59D3\u540D\uFF0C\u4E3A\u540E\u6587\u201C\uC5D0\uB9B0\u201D\u7684\u5F02\u5F62\u5199\u6CD5"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u5F15\u53F7\u6807\u8BB0\u3001\u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u00B7 \u89D2\u8272\u81EA\u62A5\u59D3\u540D\uFF0C\u4E3A\u540E\u6587\u201C\uC5D0\uB9B0\u201D\u7684\u5F02\u5F62\u5199\u6CD5",
+      "detail": "NNP \u00B7 \u672C\u6B21 1 \u5904 \u00B7 1 \u9875 \u00B7 95%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 3,
+      "reviewedAt": "2026-12-17T04:35:28.6623296\u002B00:00",
+      "note": "\u9700\u4E0A\u4E0B\u6587"
+    },
+    {
+      "status": 3,
+      "reviewedAt": "2026-12-17T04:36:15.4786559\u002B00:00",
+      "note": "\u9700\u4E0A\u4E0B\u6587"
+    },
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:36:57.5173645\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    },
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:37:12.1579228\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "\u827E\u7433\u7684\u9519\u8BEF\u8BFB\u6CD5",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:37:12.1579326\u002B00:00",
+  "confidence": 0.946,
+  "frequency": 1,
+  "contextSampleCount": 1,
+  "isConfirmed": true
+}

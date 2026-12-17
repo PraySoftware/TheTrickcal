@@ -1,0 +1,93 @@
+{
+  "id": "term-9ced9a2e6d7f",
+  "kind": 5,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC815\uC2E0\uCCB4",
+    "lemma": "\uC815\uC2E0\uCCB4",
+    "nativePos": "NNP\u002BNNG",
+    "upos": "PROPN",
+    "aliases": [],
+    "variants": [],
+    "safeAliases": [],
+    "safeVariants": []
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u7CBE\u795E\u4F53",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u7CBE\u795E\u4F53",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Astral Form",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 25,
+      "sentenceId": "25:0.093923:0.106895:0.801719:0.025296:0",
+      "excerpt": "\uB354 \uC2DC\uB3C4\uD574\uBD10\uB3C4 \uACB0\uACFC\uB294 \uB611\uAC19\uC558\uB2E4. \uD55C\uCC38\uC744 \uADF8\uB7EC\uB2E4\uAC00 \uAE68\uB2EC\uC558\uB2E4. \uBB38\uC81C\uB294 \uB108\uD55C\uD14C \uC788\uB294 \uAC8C \uC544\uB2C8\uB77C \uB098\uC5D0\uAC8C \uC788\uC5C8\uB2E4. \uB098\uB294 \uBCF4\uD1B5 \uBCF8\uCCB4\uC778 \uB098\uBB34\uC5D0 \uAE43\uB4E4\uC5B4 \uC9C0\uB0B8\uB2E4. \uB54C\uB85C\uB294 \uC758\uC2DD\uC744 \uB0B4\uBCF4\uB0B4\uC5B4 \uC815\uC2E0\uCCB4 \uC0C1\uD0DC\uB85C \uC232\uC744 \uB3CC\uC544\uB2E4\uB154\uB2E4. \uC232\uC758 \uC874\uC7AC\uB4E4\uC740 \uC815\uC2E0\uCCB4 \uC0C1\uD0DC\uC778 \uB098\uB97C \uC778\uC2DD\uD558\uC9C0 \uBABB\uD588 \uB2E4. \uB108\uB3C4 \uB9C8\uCC2C\uAC00\uC9C0\uC600\uB2E4. \uADF8 \uC0AC\uC2E4\uC744 \uAE68\uB2EB\uACE0 \uB108\uC640 \uBE44\uC2B7\uD55C \uD615\uD0DC\uB85C \uC2E4\uCCB4\uD654\uD588\uB2E4. \uCD5C \uB300\uD55C \uC18C\uB9AC\uB3C4 \uBE44\uC2B7\uD558\uAC8C \uB0BC \uC218 \uC788\uB3C4\uB85D \uB9CC\uB4E4\uC5C8\uB2E4.",
+      "translationExcerpt": null,
+      "start": 95,
+      "surface": "\uC815\uC2E0\uCCB4",
+      "nativePos": "NNP\u002BNNG",
+      "basis": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u8FDE\u7EED\u540D\u8BCD\u590D\u5408 \u00B7 deepseek-flash \u00B7 \u4E3B\u89D2\u610F\u8BC6\u79BB\u4F53\u6D3B\u52A8\u65F6\u7684\u7CBE\u795E\u5F62\u6001\uFF0C\u5C5E\u4E8E\u4F5C\u54C1\u7279\u6709\u8BBE\u5B9A\u672F\u8BED\u3002"
+    },
+    {
+      "page": 25,
+      "sentenceId": "25:0.093923:0.106895:0.801719:0.025296:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 121,
+      "surface": "\uC815\uC2E0\uCCB4",
+      "nativePos": "NNG\u002BNNG",
+      "basis": "Kiwi \u00B7 \u8FDE\u7EED\u540D\u8BCD\u590D\u5408 \u00B7 deepseek-flash \u00B7 \u4E3B\u89D2\u610F\u8BC6\u79BB\u4F53\u6D3B\u52A8\u65F6\u7684\u7CBE\u795E\u5F62\u6001\uFF0C\u5C5E\u4E8E\u4F5C\u54C1\u7279\u6709\u8BBE\u5B9A\u672F\u8BED\u3002"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u8FDE\u7EED\u540D\u8BCD\u590D\u5408 \u00B7 deepseek-flash \u00B7 \u4E3B\u89D2\u610F\u8BC6\u79BB\u4F53\u6D3B\u52A8\u65F6\u7684\u7CBE\u795E\u5F62\u6001\uFF0C\u5C5E\u4E8E\u4F5C\u54C1\u7279\u6709\u8BBE\u5B9A\u672F\u8BED\u3002",
+      "detail": "NNP\u002BNNG \u00B7 \u672C\u6B21 2 \u5904 \u00B7 1 \u9875 \u00B7 94%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:25:19.346045\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:25:19.3460519\u002B00:00",
+  "confidence": 0.938,
+  "frequency": 2,
+  "contextSampleCount": 1,
+  "isConfirmed": true
+}

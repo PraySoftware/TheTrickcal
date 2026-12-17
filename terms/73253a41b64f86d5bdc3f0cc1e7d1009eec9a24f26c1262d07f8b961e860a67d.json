@@ -1,0 +1,99 @@
+{
+  "id": "term-e2abcab06b70",
+  "kind": 6,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC8FC\uC778\uB2D8",
+    "lemma": "\uC8FC\uC778\uB2D8",
+    "nativePos": "NNG\u002BXSN\u002BJX",
+    "upos": "NOUN",
+    "aliases": [],
+    "variants": [
+      "\uC8FC\uC778\uB2D8\uC740",
+      "\uC8FC\uC778\uB2D8\uC774"
+    ],
+    "safeAliases": [],
+    "safeVariants": [
+      "\uC8FC\uC778\uB2D8\uC740",
+      "\uC8FC\uC778\uB2D8\uC774"
+    ]
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u4E3B\u4EBA",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u3054\u4E3B\u4EBA\u69D8",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Master",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 57,
+      "sentenceId": "57:0.124002:0.536108:0.283610:0.023256:0",
+      "excerpt": "\u201C\uC8FC\uC778\uB2D8\uC740 \uC9C0\uAE08 \uC5C6\uB294\uB370\uC694?\u201D",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC8FC\uC778\uB2D8\uC740",
+      "nativePos": "NNG\u002BXSN\u002BJX",
+      "basis": "Kiwi \u00B7 \u656C\u79F0\u6216\u547C\u683C \u00B7 deepseek-flash \u00B7 \u6797\u4E2D\u89D2\u8272\u5BF9\u57C3\u7433\u7684\u56FA\u5B9A\u5C0A\u79F0\uFF0C\u53CD\u590D\u6307\u4EE3\u540C\u4E00\u4EBA\u7269\u3002"
+    },
+    {
+      "page": 57,
+      "sentenceId": "57:0.124002:0.689922:0.305095:0.020808:0",
+      "excerpt": "\u201C\uC8FC\uC778\uB2D8\uC774 \uAC00\uB974\uCCD0 \uC92C\uB294\uB370\uC694?\u201D",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC8FC\uC778\uB2D8\uC774",
+      "nativePos": "NNG\u002BXSN\u002BJKS",
+      "basis": "Kiwi \u00B7 \u656C\u79F0\u6216\u547C\u683C \u00B7 deepseek-flash \u00B7 \u6797\u4E2D\u89D2\u8272\u5BF9\u57C3\u7433\u7684\u56FA\u5B9A\u5C0A\u79F0\uFF0C\u53CD\u590D\u6307\u4EE3\u540C\u4E00\u4EBA\u7269\u3002"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u656C\u79F0\u6216\u547C\u683C \u00B7 deepseek-flash \u00B7 \u6797\u4E2D\u89D2\u8272\u5BF9\u57C3\u7433\u7684\u56FA\u5B9A\u5C0A\u79F0\uFF0C\u53CD\u590D\u6307\u4EE3\u540C\u4E00\u4EBA\u7269\u3002",
+      "detail": "NNG\u002BXSN\u002BJX \u00B7 \u672C\u6B21 2 \u5904 \u00B7 1 \u9875 \u00B7 99%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:33:24.1891623\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:33:24.1891737\u002B00:00",
+  "confidence": 0.99,
+  "frequency": 2,
+  "contextSampleCount": 2,
+  "isConfirmed": true
+}

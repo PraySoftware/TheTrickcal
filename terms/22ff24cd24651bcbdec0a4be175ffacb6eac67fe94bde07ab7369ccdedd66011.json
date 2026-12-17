@@ -1,0 +1,83 @@
+{
+  "id": "term-6485fb6b3e40",
+  "kind": 0,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uB77C\uC784 \uC624\uB80C\uC9C0",
+    "lemma": "\uB77C\uC784 \uC624\uB80C\uC9C0",
+    "nativePos": "NNP\u002BNNG",
+    "upos": "X",
+    "aliases": [],
+    "variants": [],
+    "safeAliases": [],
+    "safeVariants": []
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u751C\u6A59\u6811",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u30AA\u30EC\u30F3\u30B8\u306E\u6728",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Sweet Orange Tree",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 31,
+      "sentenceId": "31:0.128300:0.874337:0.773481:0.018360:1",
+      "excerpt": "\uADF8\uB7EC\uBA74 \uC74C\u2026\u2026 \uB098\uBB34\uB2C8\uAE4C \u2018\uB77C\uC784 \uC624\uB80C\uC9C0\u2019\uB85C?",
+      "translationExcerpt": null,
+      "start": 14,
+      "surface": "\uB77C\uC784 \uC624\uB80C\uC9C0",
+      "nativePos": "NNP\u002BNNG",
+      "basis": "Kiwi \u00B7 \u5F15\u53F7\u5185\u591A\u8BCD\u77ED\u8BED \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u5BF9\u53D9\u8FF0\u8005\u7684\u5355\u6B21\u63D0\u8BAE\u540D\uFF0C\u6309\u4E13\u540D\u4FDD\u7559"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u5F15\u53F7\u5185\u591A\u8BCD\u77ED\u8BED \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u5BF9\u53D9\u8FF0\u8005\u7684\u5355\u6B21\u63D0\u8BAE\u540D\uFF0C\u6309\u4E13\u540D\u4FDD\u7559",
+      "detail": "NNP\u002BNNG \u00B7 \u672C\u6B21 1 \u5904 \u00B7 1 \u9875 \u00B7 80%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:40:20.2629724\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "\u827E\u7433\u63D0\u51FA\u4F46\u672A\u91C7\u7528\u7684\u540D\u5B57\uFF0C\u7591\u4F3C\u81F4\u656C\u5C0F\u8BF4\u300A\u6211\u4EB2\u7231\u7684\u751C\u6A59\u6811\u300B\u3002",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:40:20.2630927\u002B00:00",
+  "confidence": 0.797,
+  "frequency": 1,
+  "contextSampleCount": 1,
+  "isConfirmed": true
+}

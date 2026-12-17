@@ -1,0 +1,323 @@
+{
+  "id": "term-7323714f3bb8",
+  "kind": 0,
+  "status": 1,
+  "primaryForm": {
+    "language": "ko",
+    "surface": "\uC5D8\uB4DC\uB974",
+    "lemma": "\uC5D8\uB4DC\uB974",
+    "nativePos": "NNP",
+    "upos": "PROPN",
+    "aliases": [],
+    "variants": [],
+    "safeAliases": [],
+    "safeVariants": []
+  },
+  "labels": [
+    {
+      "language": "zh",
+      "preferredLabel": "\u57C3\u5C14\u5FB7\u5C14",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "ja",
+      "preferredLabel": "\u30A8\u30EB\u30C9\u30EB",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    },
+    {
+      "language": "en",
+      "preferredLabel": "Eld\u0027r",
+      "alternativeLabels": null,
+      "isLocked": false,
+      "scope": null,
+      "notes": null,
+      "safeAlternatives": []
+    }
+  ],
+  "occurrences": [
+    {
+      "page": 32,
+      "sentenceId": "32:box:48e46af2dd8d4c42a394cdca25232114",
+      "excerpt": "\uC5D8\uB4DC\uB974 \uC5B4\uB54C, \uC5D8\uB4DC\uB974?\u201D",
+      "translationExcerpt": null,
+      "start": 0,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 32,
+      "sentenceId": "32:box:48e46af2dd8d4c42a394cdca25232114",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 8,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 32,
+      "sentenceId": "32:0.101903:0.686251:0.111111:0.024480:0",
+      "excerpt": "\u0022\uC5D8\uB4DC\uB974?\u201D",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 32,
+      "sentenceId": "32:0.101903:0.868625:0.103745:0.026928:0",
+      "excerpt": "\u201C\uC5D8\uB4DC\uB974!\u201D",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 33,
+      "sentenceId": "33:0.138735:0.197062:0.274401:0.026520:0",
+      "excerpt": "\u201C\uC5D8\uB4DC\uB974!",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 33,
+      "sentenceId": "33:0.138735:0.197062:0.274401:0.026520:1",
+      "excerpt": "\uC5D8\uB4DC\uB974!",
+      "translationExcerpt": null,
+      "start": 0,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 33,
+      "sentenceId": "33:0.138735:0.197062:0.274401:0.026520:2",
+      "excerpt": "\uC5D8\uB4DC\uB974!\u201D",
+      "translationExcerpt": null,
+      "start": 0,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 33,
+      "sentenceId": "33:0.139963:0.413709:0.210559:0.023256:0",
+      "excerpt": "\uB0B4 \uC774\uB984\uC740 \uC5D8\uB4DC\uB974\uB2E4.",
+      "translationExcerpt": null,
+      "start": 6,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 35,
+      "sentenceId": "35:0.127072:0.536108:0.110497:0.024480:0",
+      "excerpt": "\u201C\uC5D8\uB4DC\uB974.\u201D",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 36,
+      "sentenceId": "36:0.100675:0.317421:0.296501:0.023256:0",
+      "excerpt": "\u201C\uC5D8\uB4DC\uB974 \uAC00\uB2A5\uD574.",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 36,
+      "sentenceId": "36:box:7d66ef2819ec4d86b1e05a03a7eb27da",
+      "excerpt": "\u201C\uAE4C\uC544\uC545! \uC5D8\uB4DC\uB974 \uC9F1! \uC6B0\uC733\uBE5B\uAE54, \uC5D8\uB4DC\uB974! \uCD5C\uACE0\uC874\uC5C4, \uC5D8\uB4DC\uB974! \uC0AC\uB791\uD574\uC694, \uC5D8\uB4DC\uB974!\u201D",
+      "translationExcerpt": null,
+      "start": 6,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG\u002BNNG\u002BNNG",
+      "basis": "Kiwi \u00B7 \u8FDE\u7EED\u540D\u8BCD\u590D\u5408 \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 36,
+      "sentenceId": "36:box:7d66ef2819ec4d86b1e05a03a7eb27da",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 19,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 36,
+      "sentenceId": "36:box:7d66ef2819ec4d86b1e05a03a7eb27da",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 30,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 36,
+      "sentenceId": "36:box:7d66ef2819ec4d86b1e05a03a7eb27da",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 41,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 36,
+      "sentenceId": "36:box:d3fa469d5816488cbe7c70f7d945a05e",
+      "excerpt": "\u201C\uB9C8\uBC95! \uB9C8\uBC95\uC774\uC57C! \uB300\uB2E8\uD574, \uC5D8\uB4DC\uB974! \uB9C8\uC220 \uD2B8\uB9AD \uC544\uB2C8\uC9C0?",
+      "translationExcerpt": null,
+      "start": 16,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 37,
+      "sentenceId": "37:0.135666:0.110975:0.498465:0.020400:0",
+      "excerpt": "\u201C\uC5D8\uB4DC\uB974.\uD639\uC2DC \uBD88 \uB9D0\uACE0 \uB2E4\uB978 \uAC83\uB3C4 \uB9CC\uB4E4 \uC218 \uC788\uC5B4?\u201D",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 37,
+      "sentenceId": "37:0.135666:0.478172:0.227747:0.021216:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 38,
+      "sentenceId": "38:box:322090bc7ff24d5884a7c397d9ba1f36",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u4E2D\u7684\u5E76\u5217\u79F0\u547C\u3001\u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 38,
+      "sentenceId": "38:box:322090bc7ff24d5884a7c397d9ba1f36",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 6,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u4E2D\u7684\u5E76\u5217\u79F0\u547C\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 46,
+      "sentenceId": "46:0.114180:0.868217:0.456722:0.020400:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 12,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 51,
+      "sentenceId": "51:0.123389:0.656875:0.196440:0.029376:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 6,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 52,
+      "sentenceId": "52:0.128300:0.472052:0.190915:0.023664:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u4E2D\u7684\u5E76\u5217\u79F0\u547C\u3001\u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 52,
+      "sentenceId": "52:0.129527:0.716850:0.361572:0.024480:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 6,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNP",
+      "basis": "Kiwi \u00B7 \u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 58,
+      "sentenceId": "58:0.109883:0.499388:0.109883:0.024480:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 1,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u5BF9\u8BDD\u547C\u8BED\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    },
+    {
+      "page": 58,
+      "sentenceId": "58:0.111725:0.869849:0.635359:0.020808:0",
+      "excerpt": "",
+      "translationExcerpt": null,
+      "start": 33,
+      "surface": "\uC5D8\uB4DC\uB974",
+      "nativePos": "NNG",
+      "basis": "Kiwi \u00B7 \u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0"
+    }
+  ],
+  "evidence": [
+    {
+      "source": "Scanner",
+      "summary": "Kiwi \u00B7 \u547D\u540D\u7ED3\u6784\u3001\u4E13\u540D\u8BCD\u6027\u3001\u672A\u767B\u5F55\u8BCD \u00B7 deepseek-flash \u590D\u6838 \u00B7 \u89D2\u8272\u4E13\u540D\uFF0C\u8DE8\u9875\u53CD\u590D\u51FA\u73B0",
+      "detail": "NNP \u00B7 \u672C\u6B21 25 \u5904 \u00B7 10 \u9875 \u00B7 99%"
+    }
+  ],
+  "reviews": [
+    {
+      "status": 1,
+      "reviewedAt": "2026-12-17T04:20:04.2123705\u002B00:00",
+      "note": "\u5DF2\u786E\u8BA4"
+    }
+  ],
+  "rule": {
+    "scope": "entire_project",
+    "styleNote": null,
+    "syncToKiwiUserDict": false
+  },
+  "definition": "",
+  "createdAt": "2026-12-17T04:05:04.1621229\u002B00:00",
+  "updatedAt": "2026-12-17T04:20:04.2123788\u002B00:00",
+  "confidence": 0.99,
+  "frequency": 25,
+  "contextSampleCount": 12,
+  "isConfirmed": true
+}
