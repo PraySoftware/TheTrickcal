@@ -1,0 +1,75 @@
+{
+  "id": "85:0.122775:0.752754:0.775322:0.020808:0",
+  "value": {
+    "page": 85,
+    "anchor": {
+      "a": {
+        "x": 0.12277470841006753,
+        "y": 0.7527539779681762
+      },
+      "b": {
+        "x": 0.898096992019644,
+        "y": 0.7527539779681762
+      },
+      "c": {
+        "x": 0.898096992019644,
+        "y": 0.773561811505508
+      },
+      "d": {
+        "x": 0.12277470841006753,
+        "y": 0.773561811505508
+      }
+    },
+    "originalText": "\uC544\uC140\uB9B0\uC774 \uB9D0\uBB38\uC744 \uD2B8\uC790 \uB2E4\uC2DC \uC694\uC815\uB4E4\uC774 \uB098\uC5D0\uAC8C \uC120\uBB3C\uC744 \uB4E4\uC774\uBC00\uC5C8\uB2E4. \uAE08\uBC29 \uC2DC\uB04C \uBC85\uC801\uD574\uC84C\uACE0 \uB098\uB294 \uB0B4 \uC2E4\uC218\uB97C \uC804\uD600 \uAE68\uB2EB\uC9C0 \uBABB\uD55C \uCC44 \uC694\uC815\uB4E4\uC5D0\uAC8C \uD30C\uBB3B\uD614\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uC544\uC140\uB9B0\uC774 \uB9D0\uBB38\uC744 \uD2B8\uC790\uB2E4\uC2DC\uC694\uC815\uB4E4\uC774 \uB098\uC5D0\uAC8C \uC120\uBB3C\uC744\uB4E4\uC774\uBC00\uC5C8\uB2E4.\uAE08\uBC29 \uC2DC\uB04C \uBC31\uC801\uD574\uC84C\uACE0 \uB098\uB294 \uB0B4 \uC2E4\uC218\uB97C \uC804\uD600 \uAE68\uB2EB\uC9C0\uBABB\uD55C \uCC44 \uC694\uC815\uB4E4\uC5D0\uAC8C \uD30C\uBB3B\uD614\uB2E4.",
+    "locations": [
+      {
+        "page": 85,
+        "regions": [
+          {
+            "a": {
+              "x": 0.12277470841006753,
+              "y": 0.7527539779681762
+            },
+            "b": {
+              "x": 0.898096992019644,
+              "y": 0.7527539779681762
+            },
+            "c": {
+              "x": 0.898096992019644,
+              "y": 0.773561811505508
+            },
+            "d": {
+              "x": 0.12277470841006753,
+              "y": 0.773561811505508
+            }
+          },
+          {
+            "a": {
+              "x": 0.09515039901780234,
+              "y": 0.7825377396980824
+            },
+            "b": {
+              "x": 0.8238182934315531,
+              "y": 0.780905752753978
+            },
+            "c": {
+              "x": 0.8238182934315531,
+              "y": 0.8041615667074663
+            },
+            "d": {
+              "x": 0.09515039901780234,
+              "y": 0.8053855569155447
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "translationDraft": "\u963F\u585E\u7433\u4E00\u5F00\u53E3\uFF0C\u4ED9\u7075\u4EEC\u4FBF\u53C8\u7EB7\u7EB7\u628A\u793C\u7269\u585E\u5230\u6211\u9762\u524D\u3002\u573A\u9762\u7ACB\u523B\u55A7\u95F9\u8D77\u6765\uFF0C\u6211\u5B8C\u5168\u6CA1\u6709\u610F\u8BC6\u5230\u81EA\u5DF1\u7684\u5931\u8BEF\uFF0C\u5C31\u88AB\u4ED9\u7075\u4EEC\u56E2\u56E2\u56F4\u4F4F\u4E86\u3002",
+    "tags": null,
+    "reviewOnly": false
+  }
+}

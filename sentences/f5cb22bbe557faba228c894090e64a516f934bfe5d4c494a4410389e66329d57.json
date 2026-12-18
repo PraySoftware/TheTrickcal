@@ -1,0 +1,75 @@
+{
+  "id": "layout:c05e6b85ed9e4fd49f481a0ef3893685:0",
+  "value": {
+    "page": 85,
+    "anchor": {
+      "a": {
+        "x": 0.43649478207489256,
+        "y": 0.4765401876784986
+      },
+      "b": {
+        "x": 0.8833640270104359,
+        "y": 0.4765401876784986
+      },
+      "c": {
+        "x": 0.8833640270104359,
+        "y": 0.49734802121583027
+      },
+      "d": {
+        "x": 0.43649478207489256,
+        "y": 0.49734802121583027
+      }
+    },
+    "originalText": "\uBA87\uBA87 \uC694\uC815\uB4E4\uC774 \uBA54\uC774\uB974\uB97C \uB530\uB77C \uD568\uAED8 \uC0AC\uB77C\uC9C0\uB294 \uAC83\uC744 \uBCF4\uC558\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uBA87\uBA87 \uC694\uC815\uB4E4\uC774 \uBA54\uC774\uB974\uB97C \uB530\uB77C \uD568\uAED8 \uC0AC\uB77C\uC9C0\uB294 \uAC83\uC744\uBCF4\uC558\uB2E4",
+    "locations": [
+      {
+        "page": 85,
+        "regions": [
+          {
+            "a": {
+              "x": 0.43649478207489256,
+              "y": 0.4765401876784986
+            },
+            "b": {
+              "x": 0.8833640270104359,
+              "y": 0.4765401876784986
+            },
+            "c": {
+              "x": 0.8833640270104359,
+              "y": 0.49734802121583027
+            },
+            "d": {
+              "x": 0.43649478207489256,
+              "y": 0.49734802121583027
+            }
+          },
+          {
+            "a": {
+              "x": 0.09392265193370165,
+              "y": 0.5071399428804569
+            },
+            "b": {
+              "x": 0.22897483118477593,
+              "y": 0.5071399428804569
+            },
+            "c": {
+              "x": 0.22897483118477593,
+              "y": 0.5308037535699714
+            },
+            "d": {
+              "x": 0.09392265193370165,
+              "y": 0.5308037535699714
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "translationDraft": "\u6211\u770B\u89C1\u6709\u51E0\u4E2A\u4ED9\u7075\u8DDF\u7740\u6885\u5C14\u4E00\u540C\u6D88\u5931\u4E86\u3002\n\n\u8BF4\u660E\uFF1A\u539F\u6587\u7528\u201C-\uB294 \uAC83\uC744 \uBCF4\uC558\uB2E4\u201D\u8868\u793A\u4EB2\u773C\u770B\u89C1\u67D0\u4E8B\u53D1\u751F\u7684\u8FC7\u7A0B\uFF0C\u8BED\u6C14\u5E73\u5B9E\u3001\u5E26\u6709\u56DE\u60F3\u4E0E\u89C2\u5BDF\u7684\u610F\u5473\uFF1B\u7FFB\u8BD1\u91C7\u7528\u201C\u770B\u89C1\u2026\u2026\u6D88\u5931\u4E86\u201D\u6765\u4FDD\u7559\u8FD9\u79CD\u76EE\u51FB\u611F\u3002\u201C\uBA87\uBA87\u201D\u610F\u4E3A\u201C\u82E5\u5E72\u3001\u5C11\u6570\u51E0\u4E2A\u201D\uFF0C\u6545\u8BD1\u4E3A\u201C\u51E0\u4E2A\u201D\uFF0C\u6BD4\u201C\u4E00\u4E9B\u201D\u66F4\u7CBE\u786E\uFF1B\u201C\uB530\uB77C \uD568\uAED8 \uC0AC\uB77C\uC9C0\uB2E4\u201D\u5F3A\u8C03\u7ED3\u4F34\u540C\u884C\u540E\u4E00\u8D77\u6D88\u5931\uFF0C\u6545\u7528\u201C\u8DDF\u7740\u2026\u2026\u4E00\u540C\u6D88\u5931\u201D\u3002\u9002\u7528\u573A\u666F\uFF1A\u7B2C\u4E00\u4EBA\u79F0\u53D9\u4E8B\u4E2D\u63CF\u8FF0\u4ED6\u4EBA\u52A8\u4F5C\u7684\u65C1\u89C2\u8BB0\u5F55\uFF0C\u504F\u51B7\u9759\u5BA2\u89C2\u7684\u8BF4\u660E\u6027\u7B14\u8C03\u3002",
+    "tags": null,
+    "reviewOnly": false
+  }
+}
