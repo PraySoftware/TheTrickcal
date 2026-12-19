@@ -1,0 +1,74 @@
+{
+  "id": "91:0.125230:0.292942:0.776550:0.020808:0",
+  "value": {
+    "page": 91,
+    "anchor": {
+      "a": {
+        "x": 0.1252302025782689,
+        "y": 0.29294165646674825
+      },
+      "b": {
+        "x": 0.901780233271946,
+        "y": 0.29294165646674825
+      },
+      "c": {
+        "x": 0.901780233271946,
+        "y": 0.31374949000408
+      },
+      "d": {
+        "x": 0.1252302025782689,
+        "y": 0.31374949000408
+      }
+    },
+    "originalText": "\uC6B8\uCEE5\uD574\uC11C \uB530\uC9C0\uB294 \uBAA9\uC18C\uB9AC\uAC00 \uB9C8\uCE58 \uD53C\uB97C \uD1A0\uD558\uB294 \uAC83\uCC98\uB7FC \uB4E4\uB838\uB2E4. \uB0B4\uAC00 \uCC3D\uC870\uD574\uB0B4 \uACE0 \uB0B4 \uAD8C\uB2A5\uC5D0 \uB538\uB824\uC628 \uC694\uC815\uC774\uC9C0\uB9CC, \uB098\uB294 \uADF8 \uC694\uC815\uC758 \uBAA9\uC18C\uB9AC\uAC00 \uBB34\uC12D\uAC8C \uB4E4\uB838\uB2E4.",
+    "translation": null,
+    "originalRecognition": "\uC6B8\uCEE5\uD574\uC11C \uB530\uC9C0\uB294 \uBAA9\uC18C\uB9AC\uAC00 \uB9C8\uCE58 \uD53C\uB97C \uD1A0\uD558\uB294 \uAC83\uCC98\uB7FC \uB4E4\uB838\uB2E4.\uB0B4\uAC00 \uCC3D\uC870\uD574\uB0B4 \uACE0 \uB0B4 \uAD8C\uB2A5\uC5D0 \uB538\uB824\uC628 \uC694\uC815\uC774\uC9C0\uB9CC, \uB098\uB294 \uADF8 \uC694\uC815\uC758 \uBAA9\uC18C\uB9AC\uAC00 \uBB34\uC12D\uAC8C \uB4E4\uB838\uB2E4.",
+    "locations": [
+      {
+        "page": 91,
+        "regions": [
+          {
+            "a": {
+              "x": 0.1252302025782689,
+              "y": 0.29294165646674825
+            },
+            "b": {
+              "x": 0.901780233271946,
+              "y": 0.29294165646674825
+            },
+            "c": {
+              "x": 0.901780233271946,
+              "y": 0.31374949000408
+            },
+            "d": {
+              "x": 0.1252302025782689,
+              "y": 0.31374949000408
+            }
+          },
+          {
+            "a": {
+              "x": 0.10067526089625538,
+              "y": 0.32354141166870665
+            },
+            "b": {
+              "x": 0.8655616942909761,
+              "y": 0.32354141166870665
+            },
+            "c": {
+              "x": 0.8655616942909761,
+              "y": 0.3443492452060384
+            },
+            "d": {
+              "x": 0.10067526089625538,
+              "y": 0.3443492452060384
+            }
+          }
+        ]
+      }
+    ],
+    "originalConfirmed": true,
+    "isDeleted": false,
+    "tags": null,
+    "reviewOnly": false
+  }
+}
