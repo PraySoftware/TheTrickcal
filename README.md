@@ -1,3 +1,5 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/PraySoftware/TheTrickcal/blob/Korean/LICENSE)
+
 # The Trickcal — Digitization & Translation Project
 
 An unofficial, fan-led project by [PraySoftware](https://github.com/PraySoftware) dedicated to the digitization, proofreading, and translation of the Korean novel *The Trickcal*.
@@ -112,3 +114,10 @@ Maintained by **[PraySoftware](https://github.com/PraySoftware)（祈愈工造�
 ---
 
 *Dedicated to the preservation and appreciation of the original work.*
+
+
+## 许可证
+
+本仓库原创内容采用 [MITNC-1.0](https://github.com/PraySoftware/TheTrickcal/blob/Korean/LICENSE)。
+
+本许可证仅适用于本仓库权利人有权授权的原创内容。第三方代码、依赖、主题、游戏素材、原作及其衍生翻译的权利和原有许可不受本许可证变更影响。
